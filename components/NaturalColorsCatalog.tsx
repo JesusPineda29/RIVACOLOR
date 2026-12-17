@@ -9,6 +9,7 @@ import styles from './NaturalColorsCatalog.module.css';
 const BASE = '/assets/productos/naturales';
 /* Mismo corte que el CSS: en celular la foto se muestra en un modal. */
 const MOBILE_QUERY = '(max-width: 768px)';
+const STOCK_NOTE = 'Disponibilidad sujeta a stock';
 
 export default function NaturalColorsCatalog() {
   const [activeSlug, setActiveSlug] = useState('annato');
@@ -71,6 +72,7 @@ export default function NaturalColorsCatalog() {
         >
           Cotizar {active.name}
         </Link>
+        <p className={styles.stockNote}>{STOCK_NOTE}</p>
       </div>
 
       {/* Solo en celular: foto, barra de color con el nombre y botón de cotizar. */}
@@ -108,6 +110,7 @@ export default function NaturalColorsCatalog() {
             >
               Cotizar {active.name}
             </Link>
+            <p className={styles.stockNote}>{STOCK_NOTE}</p>
           </div>
         </div>
       </dialog>

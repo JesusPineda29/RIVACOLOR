@@ -239,3 +239,12 @@
   margin-top: 36px;
   text-align: center;
 }
+
+/* Aviso bajo el botón de cotizar, en la página y en el modal. */
+.stockNote {
+  margin: 12px 0 0;
+  font-family: var(--font-poppins);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #4a4a4a;
+}

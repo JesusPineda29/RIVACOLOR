@@ -219,7 +219,7 @@ export const additives: Additive[] = [
     slug: "dioxido-de-titanio",
     name: "Dióxido de titanio",
     whatIs: [
-      "Es un polvo blanco utilizado como pigmento.",
+      "Es un polvo blanco utilizado como colorante.",
     ],
     uses: [
       "Se usa en alimentos, cosméticos, productos farmacéuticos y pinturas debido a su alta opacidad y capacidad para proporcionar blancura.",

@@ -20,7 +20,7 @@ export const industriesData = [
   {
     id: 'cosmetica',
     title: 'INDUSTRIA COSMÉTICA',
-    text: 'Pigmentos, aditivos e ingredientes para productos cosméticos con innovación, estética y funcionalidad.',
+    text: 'Colorantes, aditivos e ingredientes para productos cosméticos con innovación, estética y funcionalidad.',
     photo: '/assets/bloque3/FOTO_IND_COSMETICA.jpg',
     icon: '/assets/bloque3/ICONO_UP_IND_COSMETICA.png',
   },

@@ -4,7 +4,6 @@ import Header from '@/components/Header';
 import AboutIntro from '@/components/AboutIntro';
 import AboutBanner from '@/components/AboutBanner';
 import AboutGrowth from '@/components/AboutGrowth';
-import CommercialRelations from '@/components/CommercialRelations';
 import HistoryTimeline from '@/components/HistoryTimeline';
 import Footer from '@/components/Footer';
 
@@ -22,7 +21,6 @@ export default function NosotrosPage() {
       <AboutIntro />
       <AboutBanner />
       <AboutGrowth />
-      <CommercialRelations />
       <HistoryTimeline />
       <Footer />
     </main>

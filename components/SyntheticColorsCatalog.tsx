@@ -28,9 +28,9 @@ function useIsMobile() {
 function QuoteLinks({ color }: { color: SyntheticColor }) {
   return (
     <div className={styles.quoteLinks}>
-      {/* Un solo botón (minuta 11/11); el tipo, tono o laca, se elige en el formulario. */}
+      {/* Un solo botón (minuta 11/11); el tipo, color o laca, se elige en el formulario. */}
       <Link href={`/cotizar?categoria=sinteticos&producto=${color.slug}`} className="quote-button">
-        Cotizar tono o laca
+        Cotizar color o laca
       </Link>
     </div>
   );

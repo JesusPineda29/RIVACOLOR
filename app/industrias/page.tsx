@@ -32,7 +32,7 @@ const industries = [
   {
     id: 'cosmetica',
     title: 'Cosmética',
-    text: 'Pigmentos, emolientes y activos cosméticos formulados para aportar innovación sensorial, color y textura de vanguardia.',
+    text: 'Colorantes, aditivos y activos cosméticos formulados para aportar innovación sensorial, color y textura de vanguardia.',
     icon: 'icono_ind_cosmetica.svg',
     photos: ['cosmetica_2.jpg', 'cosmetica_1.jpg', 'cosmetica_3.jpg'],
   },

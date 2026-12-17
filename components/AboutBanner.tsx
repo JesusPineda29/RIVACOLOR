@@ -26,7 +26,7 @@ export default function AboutBanner() {
       <div className={styles.band}>
         <Image
           src="/assets/nosotros/BANNER_LABORATORIO.jpg"
-          alt="Laboratorio con pigmentos naturales en polvo"
+          alt="Laboratorio con colorantes naturales en polvo"
           fill
           sizes="100vw"
           className={styles.bandImage}
